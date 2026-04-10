@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguridad Vial RD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h1 class="logo">Seguridad Vial RD</h1>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#problema">Problemática</a></li>
+        <li><a href="#consejos">Consejos</a></li>
+        <li><a href="#estadisticas">Estadísticas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero-content" id="inicio">
+      <h2>Conducir con conciencia salva vidas</h2>
+      <p>
+        La seguridad vial en República Dominicana es un tema urgente. Esta página busca
+        crear conciencia sobre la importancia de respetar las normas de tránsito y proteger vidas.
+      </p>
+      <button id="mensajeBtn">Ver mensaje importante</button>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="problema">
+      <h2>La problemática</h2>
+      <p>
+        En República Dominicana, los accidentes de tránsito representan una de las principales
+        causas de muertes y lesiones. Muchas de estas situaciones pueden evitarse con educación,
+        prudencia y respeto por las leyes de tránsito.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Exceso de velocidad</h3>
+          <p>
+            Manejar a alta velocidad reduce el tiempo de reacción y aumenta el riesgo de accidentes graves.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Uso del celular</h3>
+          <p>
+            Distraerse con el teléfono mientras se conduce puede provocar choques y poner en peligro a todos.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Irrespeto a señales</h3>
+          <p>
+            Saltarse semáforos, no ceder el paso y no respetar señales genera un tránsito caótico y peligroso.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="consejos">
+      <h2>Consejos de prevención</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Usa cinturón</h3>
+          <p>El cinturón de seguridad puede marcar la diferencia entre la vida y la muerte.</p>
+        </article>
+
+        <article class="card">
+          <h3>No conduzcas cansado</h3>
+          <p>El cansancio disminuye tu concentración y puede hacerte perder el control del vehículo.</p>
+        </article>
+
+        <article class="card">
+          <h3>Respeta los límites</h3>
+          <p>Seguir los límites de velocidad ayuda a prevenir accidentes y mejora la convivencia vial.</p>
+        </article>
+
+        <article class="card">
+          <h3>No tomes y manejes</h3>
+          <p>El alcohol afecta tus reflejos, tu juicio y tu capacidad de reaccionar a tiempo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="estadisticas">
+      <h2>Datos que deben hacernos reflexionar</h2>
+      <div class="stats">
+        <div class="stat-box">
+          <span class="stat-number">1</span>
+          <p>Una decisión irresponsable puede afectar muchas vidas.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">100%</span>
+          <p>Todos tenemos responsabilidad en la seguridad vial.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">0</span>
+          <p>Debería ser el número de muertes evitables por imprudencia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contacto">
+      <h2>Comprométete con el cambio</h2>
+      <p>
+        La seguridad vial no depende solo de las autoridades. También depende de cada conductor,
+        motociclista, peatón y ciudadano.
+      </p>
+
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="nombre" placeholder="Tu nombre" required />
+        <input type="email" id="correo" placeholder="Tu correo" required />
+        <textarea id="opinion" rows="5" placeholder="Escribe tu compromiso o mensaje" required></textarea>
+        <button type="submit">Enviar compromiso</button>
+      </form>
+
+      <p id="respuestaForm" class="respuesta-form"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Seguridad Vial RD | Proyecto web informativo creado con HTML, CSS, JavaScript y Node.js</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
